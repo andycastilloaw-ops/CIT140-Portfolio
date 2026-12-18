@@ -44,6 +44,8 @@ Week 13 - Final Client Handoff
 
 [Briefing Recording.mov](https://github.com/andycastilloaw-ops/CIT140-Portfolio/blob/main/Week13Final/Week13%3AArtifact/Briefing%20Recording.mov)
 
+[Castillo_Andy_CIT140_First_Trial_Plan.pdf](https://github.com/user-attachments/files/36468971/Castillo_Andy_CIT140_First_Trial_Plan.pdf)
+
 [Castillo_Andy_CIT140_Design_Review.pdf](https://github.com/user-attachments/files/36134418/Castillo_Andy_CIT140_Design_Review.pdf)
 
 [Castillo_Andy_CIT140_Week10-11_Marked_Design.pdf](https://github.com/user-attachments/files/36134430/Castillo_Andy_CIT140_Week10-11_Marked_Design.pdf)
