@@ -25,3 +25,10 @@ Week 10–11 – Safeguards & Acceptance Testing
 [Week10-11_Mission_Receipt.pdf](https://github.com/user-attachments/files/36134584/Week10-11_Mission_Receipt.pdf)
 
 [Castillo_Andy_CIT140_Week09_Design.drawio](https://github.com/user-attachments/files/35557936/Castillo_Andy_CIT140_Week09_Design.drawio)
+
+Week 12 - First Trial Plan
+
+[Castillo_Andy_CIT140_First_Trial_Plan.pdf](https://github.com/user-attachments/files/36468971/Castillo_Andy_CIT140_First_Trial_Plan.pdf)
+
+[Castillo_Andy_CIT140_First_Trial_Plan.docx](https://github.com/user-attachments/files/36468970/Castillo_Andy_CIT140_First_Trial_Plan.docx)
+
